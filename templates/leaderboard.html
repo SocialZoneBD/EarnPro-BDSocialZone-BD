@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block content %}<h1>Top Earners</h1><div class="card"><ol>{% for row in rows %}<li><b>{{ row.user__username }}</b> — ৳{{ row.total }}</li>{% empty %}<li>No earnings recorded yet.</li>{% endfor %}</ol><small class="muted">Ranking is based on approved credit transactions.</small></div>{% endblock %}

@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block content %}<h1>Digital Services</h1><div class="grid">{% for item in services %}<div class="card"><h3>{{ item.title }}</h3><p>{{ item.get_category_display }}</p><p>{{ item.description|truncatechars:140 }}</p><b>৳{{ item.price }}</b></div>{% empty %}<div class="card">No services available yet.</div>{% endfor %}</div>{% endblock %}
